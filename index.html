@@ -91,13 +91,30 @@ D.trait.push("Забывчивый");
 D.pack.push("Флюгегенхаймен","Лампочка","Колба","Чашка","Стакан","Зарядка для телефона","Духи","Медицинская маска","Топор","Тарелка","Пердёж в пакетике","Лабубу","Грязные трусы","Ящик Пепси","Ящик Кока-колы","Трусы","Мёртвая шлюха","Тухлая айва","Дуриан","Арбуз","Козье молоко","Сюрстрёмминг","Крабовые палочки","Кот","Собака","Ребёнок","Воздушный шарик","Рыболовная сеть");
 D.big.push("Тунгусский метеорит","Юпитер","Красный карлик","Солнце","Астероид","Янтарь с хлебом внутри","100 литров смазки","Туалет","50 литров анализов","Бурдж-Халифа","Пирамида");
 D.fact.push("Колупался у себя в жопе","Был президентом туалета","Снимался в порно","Каннибал","Имеет ПТСР","Организовал гей-оргию");
+D.pack.push("Лук Мику","Мини Мику","Пробитое колесо","Бублик");
+D.phobia.push("Боязнь геев","Боязнь лесбиянок");
+D.trait.push("Кудере","Цундере","Дендере","Яндере");
+D.fact.push("Метка раба","Тату на все тело","Тело в тату","Олицетворение греха","Находится в прайме");
+function addU(k,items){items.forEach(x=>{if(!D[k].some(y=>y.toLowerCase()===x.toLowerCase()))D[k].push(x)})}
+addU("big",["Андромеда","Млечный Путь","Андромеда + Млечный Путь","Ящик пива","Ящик водки","Ящик виски","Сибирский медведь","Склад хлеба","Ящик копчёной колбасы","Загон свиней","Вырванный из земли штат Огайо","Тренажёр для жима ногами","Огнемёт","Пустая тара для бензина","Шина от Ламборгини","Гнилой кузов от Запорожца","Вывеска магазина АТБ","Шаровая молния","Супер жидкость","Ядерная боеголовка","250 тысяч тонн тротила","Термоядерная боеголовка","Петарда","Пулемёт «НАТАША»","Полный сборник хентай-манги «что-то там с небом»","Олень Санта-Клауса","Вся индустрия США"]);
+addU("pack",["Подсолнух из ПвЗ","Очки пировидения","Бабочка в банке","Таракан в банке","Мёртвый таракан","Графический калькулятор без батареек","Ручка без ампулы","Розетка","Лампочка","Тремпель","Бутылка воды","Пустая бутылка","Чашка с мочой","5-литровая бутылка с анализами (полная)","Дырка от бублика","Колода карт","Порванные трусы","Трусы Бората","Стринги","Xbox One с GTA 6","Футбольный мяч","Волейбольный мяч","Фигурка Римуру","Инкубатор","Флешка с 256 петабайтами фурри-порно","Картина «Мужчина с необычной улыбкой»","Птичка с огромными яйцами"]);
+addU("fact",["100 млн мощи в Rise of Kingdoms","10 млн мощи в Rise of Kingdoms","ЧСВ","Воняет тухлятиной (запах не отмыть)","Ненавидит грязнуль","Ходит в душ 24 раза в день","Дрочит при виде каждого существа","Активная половая жизнь","Инородный предмет в заднем проходе","Фанат Месси","Фанат Роналду","Знает полное число «пи»","Любит вести себя как чья-то собачка","Каблук","Работал на АЭС в Чернобыле","Бывший художник с планами пойти в политику","Стал причиной апокалипсиса","Наркоман","Профессиональный лудоман","Слил все деньги в казино","Овощ"]);
+addU("health",["Гепатит А","Сифилис","Гепатит Б","Морская болезнь","Заражён Т-вирусом"]);
+addU("phobia",["Боязнь высоты","Боязнь тишины","Боязнь докторов"]);
+addU("prof",["Супер проводник","Варщик мефа","Юрист","Бариста","Сталкер","Библиотекарь","Журналист","Художник хентая","Писатель манги","Филантроп","Лудоман","Пират","Бодибилдер","Геодезист","Картограф","Кассир","Борец с вагинокапитолизмом"]);
+addU("hobby",["Лудоманить","Мазохизм","Поджог","Поджог собственных гениталий","Писать и представлять свои гей-фанфики с историческими личностями","Спрашивать у кого самый огромный член","Качать трицепс"]);
+addU("pack",["MP3-плеер","Карточка STIB","Банковская карта","Кредитная карта","Эндер-перл"]);
+addU("prof",["Охранник","Кассир","Доставщик"]);
+addU("trait",["Бесчувственный","Безэмоциональный"]);
+addU("fact",["Меломан","ТРУ АДАМ","Саб3"]);
 D.build=["Худой","Лёгкое ожирение","Среднее","Сильное","Тощий","Олимпиец","Качок","Босс KFC","Рама 2 на 2","Рама 2 на 2 на 2","Жилистый","Крепыш","Хрупкий","Шкаф","Пухлый","Дрищ-марафонец"];
-D.build.push("Несимметричный");
+D.build.push("Несимметричный","Фанат айтипедии");
 const HM=["Импотент","Член как у Бибрика","Яйца как колокола","Рак яичек"],HF=["Огромные сиськи","Опухшая пизда"];
-const SP=[["Человек"],["Тун-тун-тун-сахур"],["Фурри"],["Существо",0,100,999999],["Орк"],["Гоблин"],["Эльф"],["Кентавр"],["Пивозавр"],["Единорог"],["Аниметянка",1],["Гитлер"],["Био-мусор"],["Живое дерево"],["Пришелец",0,100,9999],["Шрек"],["Гном"],["Дворф"],["Трансформер"],["Слизь"],["Каменный человек"],["Халк"],["Снежный человек"],["Демон"],["Скелет"],["Суккуб",1],["Исекайнутый персонаж"],["Драконорождённый"],["Ящеролюд"],["Зверолюд"],["Кобольд"],["Гаргулья"],["Ангел"],["Голубь-шпион"],["Секс-робот"],["Робот"],["Робот с ИИ"],["Кукла Барби",1],["Био-масса"],["Тралалело Тралала"],["Зомби"],["Мёртвая шлюха",1],["Возрождённая нежить"],["Кубический (как Стив)"],["Роблокс-персонаж"],["Вампир"],["Бог"],["Полубог"],["Длинорукий"],["Лилипут"]];
+const SP=[["Человек"],["Тун-тун-тун-сахур"],["Фурри"],["Существо",0,100,999999],["Орк"],["Гоблин"],["Эльф"],["Кентавр"],["Пивозавр"],["Единорог"],["Аниметянка",1],["Гитлер"],["Био-мусор"],["Живое дерево"],["Пришелец",0,100,9999],["Шрек"],["Гном"],["Дворф"],["Трансформер"],["Слизь"],["Каменный человек"],["Халк"],["Снежный человек"],["Демон"],["Скелет"],["Суккуб",1],["Исекайнутый персонаж"],["Драконорождённый"],["Ящеролюд"],["Зверолюд"],["Кобольд"],["Гаргулья"],["Ангел"],["Голубь-шпион"],["Секс-робот"],["Робот"],["Робот с ИИ"],["Кукла Барби",1],["Био-масса"],["Тралалело Тралала"],["Зомби"],["Мёртвая шлюха",1],["Возрождённая нежить"],["Кубический (как Стив)"],["Роблокс-персонаж"],["Вампир"],["Бог"],["Полубог"],["Длинорукий"],["Лилипут"],["Сиреноголовый"],["Супер жидкость"],["Скуф"],["Змеялюд"],["Кал"],["Инфузория туфелька"],["Бактерия"],["Кровосос"],["Мудрый дуб"]];
 const OS=["Гетеро","Бисексуал","Гей","Лесбиянка","Любит только себя","Асексуал","Фанат Джоджо","Фанатка яой"];
 function yw(n){const e=n%10,h=n%100;return h>10&&h<15?"лет":e===1?"год":e>1&&e<5?"года":"лет"}
-const DIS=["Ядерная война. Снаружи радиация, выходить нельзя минимум 5 лет.","Смертельная пандемия. Поверхность закрыта на 3 года.","Падение астероида. Пылевая зима продлится 10 лет.","Супервулкан. Пепел закрыл солнце на 4 года.","Восстание машин. Поверхность под контролем дронов.","Вирус-зомби. Города заполнены заражёнными."];
+const DIS=["Ядерная война. Снаружи радиация, выходить нельзя минимум 5 лет.","Смертельная пандемия. Поверхность закрыта на 3 года.","Падение астероида. Пылевая зима продлится 10 лет.","Супервулкан. Пепел закрыл солнце на 4 года.","Восстание машин. Поверхность под контролем дронов.","Вирус-зомби. Города заполнены заражёнными.",
+"Цунами. Побережья смыты, суша затоплена и разрушена на годы.","Ядерная катастрофа. Аварии на станциях заразили землю, воздух и воду.","Восстание зумеров. Целое поколение захватило города и ведёт себя непредсказуемо.","Восстание секс-роботов и секс-игрушек. Они вышли из-под контроля и ищут людей.","Нападение тентаклей из хентая. Щупальца лезут из-под земли и хватают всех подряд.","Падение метеорита, как при динозаврах. Пылевая зима продлится сотни лет.","Восстание динозавров. Вернувшиеся ящеры охотятся на людей.","Засуха. Вся вода ушла, поверхность стала пустыней.","Новый ледниковый период. Планета замёрзла, снаружи минус 80.","Атака гамма-лучей. Из космоса пришёл смертельный поток излучения.","Туман с опасными существами. Из белой пелены выходят монстры.","Возрождение яростного нацизма. Фанатики захватили власть и охотятся на выживших.","Утечка Уробороса. Вирус превращает заражённых в чудовищ."];
 const BT=[
 {name:"Соляная шахта",where:"Заброшенная соляная шахта в горах, глубина 120 м, вход через старый грузовой лифт.",built:"Выработка 1960-х, в 1980-х переоборудована под убежище: бетонные перегородки и герметичные двери."},
 {name:"Военный командный пункт",where:"Секретный объект в сосновом лесу, глубина 60 м, вход замаскирован под сторожку.",built:"Построен в 1970-х из армированного бетона, толщина стен 2 м, два шлюза."},
@@ -115,7 +132,7 @@ const BT=[
 {name:"Пещера «Анус дьявола»",where:"Природная пещера в горах с тесным входом и узкими извилистыми коридорами.",built:"Укреплена бетоном у входа в 1990-х, внутри сыро и пахнет серой."},
 {name:"Подземный супермаркет",where:"Подземные этажи большого супермаркета на окраине города, глубина 8 м.",built:"Парковка и склады переоборудованы в убежище в 2000-х, на входе стальная решётка."}
 ];
-const BR=["Не работает очистка воздуха, фильтры придётся чинить вручную.","Протекает один из резервуаров с водой.","Сломана радиостанция, связи с поверхностью нет.","Не работает отопление, по ночам холодно.","Генератор заводится только с механиком.","Один шлюз не закрывается до конца.","Часть запасов еды испортилась.","На нижнем уровне выходит из строя вентиляция.","Не работает свет в одном из отсеков.","Протекают трубы водоснабжения.","Сломан подъёмник на поверхность."];
+const BR=["Не работает очистка воздуха, фильтры придётся чинить вручную.","Протекает один из резервуаров с водой.","Сломана радиостанция, связи с поверхностью нет.","Не работает отопление, по ночам холодно.","Генератор заводится только с механиком.","Один шлюз не закрывается до конца.","Часть запасов еды испортилась.","На нижнем уровне выходит из строя вентиляция.","Не работает свет в одном из отсеков.","Протекают трубы водоснабжения.","Сломан подъёмник на поверхность.","Сломан генератор.","Проблемы с подачей воды.","Утечка газа."];
 const IN=["спальные отсеки","общая столовая","оранжерея с лампами","мастерская","медпункт","оружейная","библиотека","спортзал","кинозал","дизельная","склад","комната связи","баня","бассейн"];
 const IT=["вода на 2 года","семена овощей","ящик инструментов","сухпайки на 8 месяцев","аптечка","дизельное топливо на год","фонари и батарейки","радиоаппаратура","книги и настольные игры","набор для рыбалки","запас тёплой одежды","кухонная утварь","мешки с крупой","генератор","оружие без боеприпасов"];
 function pickN(a,n){const c=a.slice(),o=[];while(o.length<n&&c.length)o.push(c.splice(Math.floor(Math.random()*c.length),1)[0]);return o}
@@ -125,7 +142,7 @@ function mkBunker(){
   if(t.big){const km=(1+Math.floor(Math.random()*50)/10).toFixed(1);area=km.replace(".",",")+" км²";cap=300+Math.floor(Math.random()*12)*50}
   else{const m2=100+Math.floor(Math.random()*47)*50;area=m2+" м²";cap=Math.max(8,Math.round(m2/30/5)*5)}
   const inside=pickN(IN,4).join(", ");
-  return{name:t.name,where:t.where,built:t.built,size:"Площадь: "+area+", уровней: "+lv+". Рассчитан на "+cap+" человек.",broken:pickN(BR,2).join(" "),inside:inside[0].toUpperCase()+inside.slice(1)+".",items:(function(){const x=pickN(IT,5).join(", ");return x[0].toUpperCase()+x.slice(1)+"."})()};
+  return{name:t.name,where:t.where,built:t.built,size:"Площадь: "+area+", уровней: "+lv+". Рассчитан на "+cap+" человек.",broken:pickN(BR,2).join(" "),inside:inside[0].toUpperCase()+inside.slice(1)+".",items:(function(){const x=pickN(IT,5).map(x=>Math.random()<.25?rnd(D.pack):x).map(fixItem).map(lc).join(", ");return x[0].toUpperCase()+x.slice(1)+"."})()};
 }
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -135,7 +152,7 @@ let isHost=false,peer=null,conn=null,H=null,V=null,code="";
 function mySid(){try{let s=sessionStorage.getItem("bsid");if(!s){s=Math.random().toString(36).slice(2,10);sessionStorage.setItem("bsid",s)}return s}catch(e){return Math.random().toString(36).slice(2,10)}}
 function hCount(){
   const r=Math.random();let acc=0;
-  for(const [n,p] of [[7,2.41e-16],[6,1.75e-6],[5,3.73e-5],[4,.05],[3,.27],[2,.4]]){acc+=p;if(r<acc)return n}
+  for(const [n,p] of [[10,1/5e12],[9,1e-12],[8,1e-4],[7,2e-4],[6,.005],[5,1/67],[4,.04],[3,1/12],[2,1/6]]){acc+=p;if(r<acc)return n}
   return 1}
 function hgt(){
   const r=Math.random();let h;
@@ -143,21 +160,46 @@ function hgt(){
   else if(r<.92)h=50+Math.floor(Math.random()*100);
   else h=Math.round(Math.exp(Math.log(201)+Math.random()*(Math.log(1000)-Math.log(201))));
   return h<300?h+" см":(h/100).toFixed(1).replace(".",",")+" м"}
-const ADULT=/порно|шлюх|ночная бабочка|онлифанс|дроч|пятки|куколд|извращен|нимфоман|озабочен|милф|некрофил|оргию|бабник|секс|дилдо|вибратор|презерватив|виагра|афродизиак|вагин|голая|сиськ|booty|thick|член|яйц|яичек|импотент|пизд|жопе|гениталий|половой акт|очко|смазк|манга (яой|юри)|big bob|трусы|синс|штурвал|алкоголик|водк|пива|амфетамин|героин|марихуан|варил мет|бесплоди/i;
+const ADULT=/порно|шлюх|ночная бабочка|онлифанс|дроч|пятки|куколд|извращен|нимфоман|озабочен|милф|некрофил|оргию|бабник|секс|дилдо|вибратор|презерватив|виагра|афродизиак|вагин|голая|сиськ|booty|thick|член|яйц|яичек|импотент|пизд|жопе|гениталий|половой акт|очко|смазк|манга (яой|юри)|big bob|трусы|синс|штурвал|алкоголик|водк|пива|амфетамин|героин|марихуан|варил мет|бесплоди|боязнь (геев|лесбиян)|метка раба|похоть|хентай|стринги|сифилис|варщик мефа|мазохизм|лудоман|казино|наркоман|заднем проходе|половая жизнь|собачка|гей-фанфик|виски|поджог/i;
 const OV={m:["Гетеро","Гей","Бисексуал","Фанат Джоджо"],f:["Гетеро","Лесбиянка","Бисексуалка","Фанатка яой"],n:["Асексуал","Любит только себя"]};
 const MINOR_OR="Не применимо (ещё ребёнок)";
+const SLIME=["Слизь","Кал","Супер жидкость"];
+const ADDABLE=["prof","trait","hobby","phobia","fact","health","pack","big"];
 const okf=c=>l=>c.a<18?l.filter(x=>!ADULT.test(x)):l;
 function raceRange(c){
   const rt=SP.find(x=>x[0]===c.race)||[];
-  let lo=5,hi=200;
+  let lo=5,hi=300;
   if(rt[2]){lo=rt[2];hi=rt[3]}
   if(ADULT.test(c.race))lo=Math.max(lo,18);
   return{rt,lo,hi}}
+const AGEB=[[5,18,1/10],[19,55,1/3],[56,100,1/7],[101,150,1/15],[151,300,1/25]];
+function pickAge(lo,hi,custom){
+  if(custom)return lo+Math.floor(Math.random()*(hi-lo+1));
+  const ws=AGEB.map(([a,b,w])=>{const x=Math.max(a,lo),y=Math.min(b,hi);return x>y?0:w*(y-x+1)/(b-a+1)});
+  let r=Math.random()*ws.reduce((p,q)=>p+q,0);
+  for(let i=0;i<AGEB.length;i++){
+    r-=ws[i];
+    if(r<0){const x=Math.max(AGEB[i][0],lo),y=Math.min(AGEB[i][1],hi);return x+Math.floor(Math.random()*(y-x+1))}
+  }
+  return hi}
+function fertInf(g,a){return Math.random()<.3}
+const SINS=["Гордыня","Алчность","Зависть","Гнев","Похоть","Чревоугодие","Уныние"];
+function sinFact(c){return"Олицетворяет грех: "+rnd(c.a<18?SINS.filter(x=>!ADULT.test(x)):SINS)+" (1 из 7 смертных грехов)"}
+function heightFor(c){
+  if(c.race==="Сиреноголовый"){const h=500+Math.floor(Math.random()*801);return(h/100).toFixed(1).replace(".",",")+" м"}
+  return hgt()}
+function withH(c,b){
+  if(/^Объём/.test(b)||b==="Рама 2 на 2"||b==="Рама 2 на 2 на 2")return b;
+  if(b==="Фанат айтипедии")return b+", рост "+(1+Math.floor(Math.random()*50))+" см";
+  return b+", рост "+heightFor(c)}
+const bld=c=>SLIME.includes(c.race)?"Объём: "+(1+Math.floor(Math.random()*100))+" л":withH(c,rnd(c.race==="Сиреноголовый"?D.build.filter(x=>x!=="Фанат айтипедии"):D.build));
+function rollTxt(c,k){const v=rnd(okf(c)(D[k]));return k==="fact"&&v==="Олицетворение греха"?sinFact(c):v}
+function hcm(c){const m=String(c.build).match(/рост ([\d,]+) (см|м)/);return m?parseFloat(m[1].replace(",","."))*(m[2]==="м"?100:1):NaN}
 function genAge(c){
   const{rt,lo,hi}=raceRange(c),gr=Math.random();
   c.g=gr<.15?"n":rt[1]?"f":gr<.575?"m":"f";
-  c.a=lo+Math.floor(Math.random()*(hi-lo+1));
-  c.fi=(c.g==="f"&&c.a>45&&c.a<=200)||Math.random()<.3}
+  c.a=pickAge(lo,hi,!!rt[2]);
+  c.fi=fertInf(c.g,c.a)}
 function fmtAge(c){
   const f=c.g==="f";
   return(c.g==="n"?"Бесполый":f?"Женский":"Мужской")+", "+c.a.toLocaleString("ru-RU")+" "+yw(c.a)+(c.a<18?"":", "+(c.g==="n"?"не может иметь детей":c.fi?(f?"бесплодна":"бесплоден"):"может иметь детей"))}
@@ -166,17 +208,22 @@ function rollOrient(c){
   if(c.g==="n")return rnd(OV.n);
   const f=c.g==="f",r=Math.random();
   return r<.6?"Гетеро":r<.73?(f?"Лесбиянка":"Гей"):r<.86?(f?"Бисексуалка":"Бисексуал"):(f?"Фанатка яой":"Фанат Джоджо")}
+const HEALTHY=["Полностью здоров","Железное здоровье","Отличная физическая форма","Полный иммунитет ко всему"];
 function rollHealth(c){
   const n=hCount();
-  let pool=okf(c)(D.health.concat(c.g==="f"?HF:c.g==="m"?HM:[]));
-  if(n>1)pool=pool.filter(x=>x!=="Полностью здоров"&&x!=="Железное здоровье");
-  return pickN(pool,n).join(", ")}
+  const all=okf(c)(D.health.concat(c.g==="f"?HF:c.g==="m"?HM:[]));
+  if(n===1&&Math.random()<1/7)return rnd(all.filter(x=>HEALTHY.includes(x)));
+  const l=pickN(all.filter(x=>!HEALTHY.includes(x)),n).join(", ");
+  return n>=7?"Поломан в плане здоровья ("+n+"): "+l:l}
+const lc=x=>/^[А-ЯЁ][а-яё]/.test(x)?x[0].toLowerCase()+x.slice(1):x;
 const fixItem=x=>x==="Гантели"?"Гантели "+(1+Math.floor(Math.random()*50))+" кг":x;
 function rollPack(c){
-  let np=2;
-  if(Math.random()<.7){np=3;if(Math.random()<.55){np=4;if(Math.random()<.35)np=5}}
-  return pickN(okf(c)(D.pack),np).map(fixItem).join(", ")}
-function rollBig(c){return pickN(okf(c)(D.big),Math.random()<.4?2:1).join(", ")}
+  const r=Math.random();let np=3,acc=0;
+  for(const [n,p] of [[7,1/500],[6,1/50],[5,1/10],[4,1/4]]){acc+=p;if(r<acc){np=n;break}}
+  const it=pickN(okf(c)(D.pack),np).map(fixItem);
+  if(Math.random()<1/137500)it[Math.floor(Math.random()*it.length)]="Пиратский токен";
+  return it.join(", ")}
+function rollBig(c){const r=Math.random();return pickN(okf(c)(D.big),r<1/12?3:r<1/12+1/4?2:1).join(", ")}
 function rollKey(c,k){
   if(k==="race")c.race=rnd(SP)[0];
   else if(k==="age")genAge(c);
@@ -184,13 +231,22 @@ function rollKey(c,k){
   else if(k==="health")c.health=rollHealth(c);
   else if(k==="pack")c.pack=rollPack(c);
   else if(k==="big")c.big=rollBig(c);
-  else if(k==="build")c.build=rnd(D.build)+", рост "+hgt();
-  else c[k]=rnd(okf(c)(D[k]))}
+  else if(k==="build")c.build=bld(c);
+  else c[k]=rollTxt(c,k)}
 function norm(c){
   const{rt,lo,hi}=raceRange(c);
   if(rt[1]&&c.g==="m")c.g="f";
-  if(c.a<lo||c.a>hi){c.a=lo+Math.floor(Math.random()*(hi-lo+1));c.fi=(c.g==="f"&&c.a>45&&c.a<=200)||Math.random()<.3}
+  if(c.a<lo||c.a>hi){c.a=pickAge(lo,hi,!!rt[2]);c.fi=fertInf(c.g,c.a)}
   c.age=fmtAge(c);
+  const hh=hcm(c),vol=/^Объём/.test(c.build),framed=/^Рама/.test(c.build),tiny=/^Фанат айтипедии/.test(c.build);
+  let badB;
+  if(SLIME.includes(c.race))badB=!vol;
+  else if(vol)badB=true;
+  else if(c.race==="Сиреноголовый")badB=tiny||(!framed&&!(hh>=500&&hh<=1300));
+  else if(tiny)badB=!(hh>=1&&hh<=50);
+  else if(framed)badB=false;
+  else badB=!(hh>=50&&hh<=1000);
+  if(badB)c.build=bld(c);
   if(c.a<18){
     c.orient=MINOR_OR;
     ["prof","trait","hobby","phobia","fact","health","pack","big"].forEach(k=>{if(ADULT.test(c[k]))rollKey(c,k)});
@@ -200,8 +256,8 @@ function norm(c){
 function deal(){
   const c={race:rnd(SP)[0]};
   genAge(c);
-  ["prof","trait","hobby","phobia","fact"].forEach(k=>c[k]=rnd(okf(c)(D[k])));
-  c.build=rnd(D.build)+", рост "+hgt();
+  ["prof","trait","hobby","phobia","fact"].forEach(k=>c[k]=rollTxt(c,k));
+  c.build=bld(c);
   c.health=rollHealth(c);c.orient=rollOrient(c);c.pack=rollPack(c);c.big=rollBig(c);
   return norm(c)}
 const nm=i=>(H.players[i]&&H.players[i].name)||"игрок";
@@ -213,16 +269,18 @@ const AB=[
 {id:"swap",n:"Подмена",d:"Выберите игрока и его характеристику, затем один из трёх случайных вариантов замены.",need:"key",tg:"other",pend:1},
 {id:"addpack",n:"Ещё одна мелочь",d:"Добавить случайную вещь в свой рюкзак.",tg:"self"},
 {id:"addbig",n:"Ещё один крупный предмет",d:"Добавить случайную вещь в свой крупный инвентарь.",tg:"self"},
-{id:"rebirth",n:"Перерождение",d:"Получить полностью новую карточку. Всё снова станет скрытым.",tg:"self"},
+{id:"rebirth",n:"Перерождение",d:"Получить полностью новую карточку. Уже раскрытые характеристики остаются раскрытыми, но с новыми значениями.",tg:"self"},
 {id:"spy",n:"Шпионаж",d:"Тайно узнать одну характеристику другого игрока (видите только вы).",need:"key",tg:"other"},
 {id:"immune",n:"Иммунитет",d:"Вас нельзя изгнать в этом раунде: голоса против вас пропадают.",tg:"self"},
 {id:"anyitem",n:"Любой предмет",d:"Впишите название любого предмета: он случайно попадёт в ваш рюкзак или крупный инвентарь.",tg:"self",item:1},
 {id:"master",n:"Мастер на все руки",d:"Чинит все поломки в бункере. Если поломок уже нет, вы просто получите ящик инструментов.",tg:"self"},
 {id:"planner",n:"Планировщик",d:"Добавляет одно место в бункер.",tg:"self"},
 {id:"joker",n:"Карта джокера",d:"Меняет одну случайную характеристику случайному игроку. В журнал записывается, кому и что изменили.",tg:"self"},
-{id:"godhand",n:"Рука бога перерождения",d:"Перерождение (полностью новая карточка) для вас или выбранного игрока.",tg:"any"}
+{id:"godhand",n:"Рука бога перерождения",d:"Перерождение (полностью новая карточка) для вас или выбранного игрока. Раскрытые характеристики остаются раскрытыми, но меняются.",tg:"any"},
+{id:"doctor",n:"Доктор",d:"С шансом 95% полностью вылечит выбранного игрока (можно себя): вместо здоровья будет «Полностью здоров».",tg:"any"},
+{id:"nurse",n:"Помощник доктора",d:"С шансом 55% вылечит выбранного игрока (можно себя): вместо здоровья будет «Здоров».",tg:"any"}
 ];
-const ABW={master:10,planner:15,godhand:15};
+const ABW={master:10,planner:15,godhand:5};
 function pickAb(){
   const ids=AB.map(x=>x.id),fixed=Object.keys(ABW).reduce((a,k)=>a+ABW[k],0),others=ids.filter(i=>!(i in ABW));
   const w=i=>i in ABW?ABW[i]:(100-fixed)/others.length,out=[];
@@ -288,7 +346,7 @@ function spRun(s,a,prep){
       item=known;
     }
     addTo(c,Math.random()<.5?"pack":"big",fixItem(item));p.card=c}
-  else if(ab.id==="rebirth"){p.card=deal();p.rev={}}
+  else if(ab.id==="rebirth"){p.card=deal()}
   else if(ab.id==="master"){
     if(H.bunker.fixed){x="в бункере нет поломок";addTo(c,"big","Ящик инструментов");p.card=c}
     else{H.bunker.fixed=true;H.bunker.broken="Все поломки устранены (Мастер на все руки).";x="все поломки в бункере починены"}
@@ -309,7 +367,12 @@ function spRun(s,a,prep){
     H.players[tid].card=jc;
     x="у игрока "+nm(tid)+" изменена характеристика «"+TR[key]+"»";
   }
-  else if(ab.id==="godhand"){H.players[t].card=deal();H.players[t].rev={}}
+  else if(ab.id==="doctor"||ab.id==="nurse"){
+    const ok=Math.random()<(ab.id==="doctor"?.95:.55);
+    if(ok){c.health=ab.id==="doctor"?"Полностью здоров":"Здоров";H.players[t].card=c}
+    x=ok?"лечение удалось":"лечение не удалось";
+  }
+  else if(ab.id==="godhand"){H.players[t].card=deal()}
   else if(ab.id==="spy"){(p.spy=p.spy||[]).push({t,k})}
   else if(ab.id==="immune"){p.imm=H.round}
   else return;
@@ -330,6 +393,7 @@ function tally(){
 const A={
   start(s){
     if(s!=="host")return;
+    H.order=pickN(H.order,H.order.length);
     const ids=H.order.filter(i=>!H.players[i].off);
     if(ids.length<2){msg("Нужно минимум 2 игрока");return}
     msg("");
@@ -370,15 +434,38 @@ const A={
     const hp=H.players.host;hp.note="";
     const t=H.players[a.target];
     if(!t||!t.card||!KEYS.includes(a.key))return;
-    const c=JSON.parse(JSON.stringify(t.card)),v=String(a.val||"").trim().slice(0,120);
-    if(!v){rollKey(c,a.key);norm(c)}
+    const k=a.key,c=JSON.parse(JSON.stringify(t.card)),custom=String(a.val||"").trim().slice(0,120),pick=String(a.pick||"").slice(0,120);
+    const v=custom||pick,minor=c.a<18;
+    if(!v){rollKey(c,k);norm(c)}
     else{
-      if(a.key==="age"){hp.note="Пол и возраст нельзя задать вручную: оставьте поле пустым для случайной замены.";return}
-      if(c.a<18){hp.note="Для персонажей младше 18 лет доступна только случайная замена.";return}
-      c[a.key]=v;
+      if(k==="age"){hp.note="Пол и возраст нельзя задать вручную: оставьте поля пустыми для случайной замены.";return}
+      if(minor&&k==="orient"){hp.note="У персонажей младше 18 лет ориентация не задаётся.";return}
+      if(minor&&custom){hp.note="Для персонажей младше 18 лет можно выбрать только значение из списка или случайную замену.";return}
+      if(minor&&ADULT.test(pick)){hp.note="Это значение недоступно для персонажей младше 18 лет.";return}
+      let val=v;
+      if(k==="fact"&&val==="Олицетворение греха")val=sinFact(c);
+      if(k==="pack"&&val==="Гантели")val=fixItem(val);
+      if(k==="build"&&!/рост|Объём/.test(val))val=withH(c,val);
+      if(a.mode==="add"){
+        if(!ADDABLE.includes(k)){hp.note="Для этой характеристики можно только поменять значение.";return}
+        addTo(c,k,val);
+      }else c[k]=val;
+      if(k==="race")norm(c);
     }
     t.card=c;
-    H.log.push("Ведущий изменил характеристику игрока "+nm(a.target)+" («"+TR[a.key]+"»).");
+    H.log.push("Ведущий изменил характеристику игрока "+nm(a.target)+" («"+TR[k]+"»).");
+  },
+  admsp(s,a){
+    if(s!=="host"||!a||typeof a!=="object")return;
+    const hp=H.players.host;hp.note="";
+    const t=H.players[a.target];
+    if(!t||!H.alive.includes(a.target)){hp.note="Игрок не участвует в игре.";return}
+    const ab=AB.find(x=>x.id===a.ab),slot=a.slot===1?1:0;
+    if(!ab)return;
+    if(!t.sp||t.sp.length!==2)t.sp=["",""];
+    if(!t.spu)t.spu=[false,false];
+    t.sp[slot]=ab.id;t.spu[slot]=false;t.pend=null;
+    H.log.push("Ведущий изменил спецвозможность игрока "+nm(a.target)+".");
   },
   kick(s,id){
     if(s!=="host"||H.phase!=="lobby"||!id||id==="host")return;
@@ -387,6 +474,18 @@ const A={
     const c=p.conn;
     delete H.players[id];H.order=H.order.filter(i=>i!==id);
     if(c){try{if(c.open)c.send({t:"kick"})}catch(e){}setTimeout(()=>{try{c.close()}catch(e){}},400)}
+  },
+  pirate(s,mode){
+    const p=H.players[s];
+    if(!p||!p.card||!H.alive.includes(s)||(H.phase!=="reveal"&&H.phase!=="vote"))return;
+    const c=JSON.parse(JSON.stringify(p.card)),items=String(c.pack).split(", "),i=items.indexOf("Пиратский токен");
+    if(i<0)return;
+    items.splice(i,1);
+    c.pack=items.length?items.join(", "):"Пусто (токен обменян)";
+    if(mode==="big")addTo(c,"big",pickN(okf(c)(D.big),3).join(", "));
+    else addTo(c,"pack",pickN(okf(c)(D.pack),5).map(fixItem).join(", "));
+    p.card=c;
+    H.log.push(nm(s)+" обменял редкий предмет: "+(mode==="big"?"получил 3 случайных предмета в крупный инвентарь":"получил 5 случайных предметов в рюкзак")+".");
   },
   restart(s){A.start(s)},
   skip(s){if(s!=="host"||(H.phase!=="reveal"&&H.phase!=="vote"))return;H.log.push("Раунд "+H.round+": голосование пропущено, никто не изгнан.");H.votes={};H.phase="reveal";H.round++},
@@ -489,7 +588,7 @@ function send(t,arg){
 }
 
 /* ---------- Интерфейс ---------- */
-let UI={slot:-1,key:"prof",target:"",cat:"pack",item:""},ADM={t:"",k:"prof",v:"",open:false},joinTok=0,deferred=false;
+let UI={slot:-1,key:"prof",target:"",cat:"pack",item:""},ADM={t:"",k:"prof",v:"",pick:"",mode:"replace",slot:"0",ab:"",open:false},joinTok=0,deferred=false;
 function tgOpts(ab){
   const al=V.players.filter(p=>p.st==="in");
   if(ab.tg==="any")return al.map(p=>({id:p.id,name:p.name+(p.id===V.me?" (вы)":"")}));
@@ -529,16 +628,36 @@ function spGo(){
   if(ab.item){const it=String(UI.item||"").trim();if(!it){msg("Введите название предмета");return}arg.item=it}
   send(ab.pend?"spprep":"spuse",arg);
   UI.slot=-1}
+function pirateHtml(){
+  const me=V.players.find(p=>p.id===V.me);
+  if(!me||me.st!=="in"||(V.phase!=="reveal"&&V.phase!=="vote")||!me.vals||!/Пиратский токен/.test(me.vals.pack||""))return"";
+  return'<h2>Пиратский токен</h2><div class="card me"><div class="mu">У вас в рюкзаке пиратский токен. Его можно один раз обменять на случайные предметы: токен исчезнет.</div><div class="row"><button class="sm" type="button" data-act="pirate" data-id="pack">5 случайных предметов в рюкзак</button><button class="sm" type="button" data-act="pirate" data-id="big">3 случайных предмета в крупный инвентарь</button></div></div>'}
+function admOpts(k){
+  let l=[];
+  if(k==="race")l=SP.map(x=>x[0]);
+  else if(k==="orient")l=[...new Set([].concat(OV.m,OV.f,OV.n))];
+  else if(k!=="age")l=(D[k]||[]).slice();
+  if(k==="pack")l.push("Пиратский токен");
+  return l.sort((x,y)=>x.localeCompare(y,"ru"))}
+function admTarget(){
+  const pl=V.players.filter(p=>p.st==="in"||p.st==="out");
+  return pl.some(p=>p.id===ADM.t)?ADM.t:(pl[0]&&pl[0].id)}
 function admHtml(){
   const pl=V.players.filter(p=>p.st==="in"||p.st==="out");
   if(!pl.length)return"";
-  const sel=pl.some(p=>p.id===ADM.t)?ADM.t:pl[0].id;
-  return'<details id="adm"'+(ADM.open?' open':'')+'><summary><b>Админ-панель ведущего</b></summary><div class="card"><div class="mu">Изменить характеристику игрока. Пустое поле: случайная замена.</div>'+
+  const sel=admTarget(),opts=admOpts(ADM.k),abSel=ADM.ab||AB[0].id;
+  return'<details id="adm"'+(ADM.open?' open':'')+'><summary><b>Админ-панель ведущего</b></summary><div class="card"><div class="mu">Изменить характеристику игрока: выберите значение из списка или впишите своё. Если оба поля пустые, будет случайная замена.</div>'+
     (V.note?'<div style="color:var(--bad);margin:6px 0">'+esc(V.note)+'</div>':'')+
     '<div class="row"><select data-adm="t">'+pl.map(p=>'<option value="'+esc(p.id)+'"'+(p.id===sel?' selected':'')+'>'+esc(p.name)+'</option>').join("")+'</select>'+
     '<select data-adm="k">'+KEYS.map(k=>'<option value="'+k+'"'+(ADM.k===k?' selected':'')+'>'+esc(TR[k])+'</option>').join("")+'</select></div>'+
-    '<div class="row"><input data-adm="v" maxlength="120" placeholder="Своё значение (пусто: случайное)" value="'+esc(ADM.v)+'"></div>'+
-    '<div class="row"><button type="button" data-act="admgo">Применить</button></div></div></details>'}
+    '<div class="row">'+(opts.length?'<select data-adm="pick"><option value="">— из списка —</option>'+opts.map(x=>'<option value="'+esc(x)+'"'+(ADM.pick===x?' selected':'')+'>'+esc(x)+'</option>').join("")+'</select>':'<span class="mu">Для этой характеристики списка нет</span>')+
+    (ADDABLE.includes(ADM.k)?'<select data-adm="mode"><option value="replace"'+(ADM.mode!=="add"?' selected':'')+'>Поменять</option><option value="add"'+(ADM.mode==="add"?' selected':'')+'>Добавить к текущему</option></select>':'')+'</div>'+
+    '<div class="row"><input data-adm="v" maxlength="120" placeholder="Или своё значение" value="'+esc(ADM.v)+'"></div>'+
+    '<div class="row"><button type="button" data-act="admgo">Применить</button></div>'+
+    '<div class="mu" style="margin-top:12px">Спецвозможности выбранного игрока</div>'+
+    '<div class="row"><select data-adm="slot"><option value="0"'+(ADM.slot!=="1"?' selected':'')+'>Слот 1</option><option value="1"'+(ADM.slot==="1"?' selected':'')+'>Слот 2</option></select>'+
+    '<select data-adm="ab">'+AB.map(x=>'<option value="'+x.id+'"'+(x.id===abSel?' selected':'')+'>'+esc(x.n)+'</option>').join("")+'</select>'+
+    '<button type="button" data-act="admsp">Выдать</button></div></div></details>'}
 function rows(p){
   if(!p.vals)return '<p class="mu">Карточка не выдана</p>';
   const full=p.st==="out"||V.phase==="over";
@@ -588,7 +707,7 @@ function render(force){
     h+='</div>';
     h+=admHtml();
   }
-  h+=spHtml();
+  h+=pirateHtml()+spHtml();
   h+='<h2>Игроки</h2>';
   V.players.filter(p=>p.st!=="spec").forEach(p=>{
     const isMe=p.id===V.me,mine=V.myVote===p.id;
@@ -610,9 +729,13 @@ $("#main").addEventListener("click",e=>{
   if(ac==="pick"){send("sppick",+b.dataset.id);return}
   if(ac==="pcancel"){send("spcancel");return}
   if(ac==="admgo"){
-    const pl=V.players.filter(p=>p.st==="in"||p.st==="out"),t=pl.some(p=>p.id===ADM.t)?ADM.t:(pl[0]&&pl[0].id);
+    const t=admTarget();
     if(!t)return;
-    send("adm",{target:t,key:ADM.k,val:ADM.v});ADM.v="";return}
+    send("adm",{target:t,key:ADM.k,val:ADM.v,pick:ADM.pick,mode:ADM.mode});ADM.v="";ADM.pick="";return}
+  if(ac==="admsp"){
+    const t=admTarget();
+    if(!t)return;
+    send("admsp",{target:t,slot:+ADM.slot,ab:ADM.ab||AB[0].id});return}
   if(ac==="kick"&&!confirm("Выгнать игрока из комнаты?"))return;
   if(b.dataset.act==="restart"&&!confirm("Начать заново? Все получат новые карточки, бункер и катастрофу."))return;
   send(b.dataset.act,b.dataset.id);
@@ -620,7 +743,7 @@ $("#main").addEventListener("click",e=>{
 $("#main").addEventListener("change",e=>{
   const d=e.target.dataset||{};
   if(d.ui){UI[d.ui]=e.target.value;if(d.ui==="cat"){UI.item="";render(true)}}
-  if(d.adm)ADM[d.adm]=e.target.value;
+  if(d.adm){ADM[d.adm]=e.target.value;if(d.adm==="k"){ADM.pick="";if(!ADDABLE.includes(ADM.k))ADM.mode="replace";render(true)}}
 });
 $("#main").addEventListener("input",e=>{const d=e.target.dataset||{};if(d.adm)ADM[d.adm]=e.target.value;if(d.ui)UI[d.ui]=e.target.value});
 $("#main").addEventListener("focusout",()=>{if(deferred){deferred=false;setTimeout(render,400)}});
