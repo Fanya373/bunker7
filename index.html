@@ -9,7 +9,7 @@
 @media (prefers-color-scheme:dark){:root{--bg:#14130f;--sf:#1f1d18;--tx:#ece7da;--mu:#9b9587;--ac:#e68d4d;--bd:#39352b;--ok:#6fc08b;--bad:#f0877f;color-scheme:dark}}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:760px;margin:0 auto;padding:16px}
+main{max-width:900px;margin:0 auto;padding:16px}
 h1{font-size:26px;margin:4px 0 2px}
 h2{font-size:18px;margin:18px 0 8px}
 .mu{color:var(--mu)}
@@ -37,6 +37,13 @@ select{max-width:100%}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .code{font-size:30px;letter-spacing:4px;font-weight:700}
 .link{word-break:break-all;user-select:all;font-size:14px}
+.tbl{overflow-x:auto;border:1px solid var(--bd);border-radius:12px;background:var(--sf);margin:10px 0}
+.tbl table{border-collapse:collapse;min-width:100%}
+.tbl th,.tbl td{border-bottom:1px solid var(--bd);border-right:1px solid var(--bd);padding:6px 8px;vertical-align:top;font-size:14px;text-align:left;min-width:130px;max-width:230px}
+.tbl th.k{position:sticky;left:0;background:var(--sf);color:var(--mu);font-weight:600;min-width:104px;max-width:120px;z-index:1}
+.tbl thead th{font-weight:400}
+.tbl th.me,.tbl td.me{background:color-mix(in srgb,var(--ac) 10%,var(--sf))}
+.tbl .out{opacity:.6}
 ul{padding-left:20px;margin:6px 0}
 </style>
 </head>
@@ -107,6 +114,9 @@ addU("pack",["MP3-плеер","Карточка STIB","Банковская ка
 addU("prof",["Охранник","Кассир","Доставщик"]);
 addU("trait",["Бесчувственный","Безэмоциональный"]);
 addU("fact",["Меломан","ТРУ АДАМ","Саб3"]);
+addU("pack",["Биткойн","Доктор Пеппер","Пистолет Макарова"]);
+addU("big",["Робот: дискорд-модератор (шуточный)","Робот-стример","Робот-разработчик игры","Базука","Телевизор"]);
+addU("prof",["Дискорд-модератор","Админ ТГ-канала","Разработчик игр"]);
 D.build=["Худой","Лёгкое ожирение","Среднее","Сильное","Тощий","Олимпиец","Качок","Босс KFC","Рама 2 на 2","Рама 2 на 2 на 2","Жилистый","Крепыш","Хрупкий","Шкаф","Пухлый","Дрищ-марафонец"];
 D.build.push("Несимметричный","Фанат айтипедии");
 const HM=["Импотент","Член как у Бибрика","Яйца как колокола","Рак яичек"],HF=["Огромные сиськи","Опухшая пизда"];
@@ -161,7 +171,7 @@ function hgt(){
   else h=Math.round(Math.exp(Math.log(201)+Math.random()*(Math.log(1000)-Math.log(201))));
   return h<300?h+" см":(h/100).toFixed(1).replace(".",",")+" м"}
 const ADULT=/порно|шлюх|ночная бабочка|онлифанс|дроч|пятки|куколд|извращен|нимфоман|озабочен|милф|некрофил|оргию|бабник|секс|дилдо|вибратор|презерватив|виагра|афродизиак|вагин|голая|сиськ|booty|thick|член|яйц|яичек|импотент|пизд|жопе|гениталий|половой акт|очко|смазк|манга (яой|юри)|big bob|трусы|синс|штурвал|алкоголик|водк|пива|амфетамин|героин|марихуан|варил мет|бесплоди|боязнь (геев|лесбиян)|метка раба|похоть|хентай|стринги|сифилис|варщик мефа|мазохизм|лудоман|казино|наркоман|заднем проходе|половая жизнь|собачка|гей-фанфик|виски|поджог/i;
-const OV={m:["Гетеро","Гей","Бисексуал","Фанат Джоджо"],f:["Гетеро","Лесбиянка","Бисексуалка","Фанатка яой"],n:["Асексуал","Любит только себя"]};
+const OV={m:["Гетеро","Гей","Бисексуал","Фанат Джоджо","Асексуал"],f:["Гетеро","Лесбиянка","Бисексуалка","Фанатка яой","Асексуал"],n:["Асексуал","Любит только себя"]};
 const MINOR_OR="Не применимо (ещё ребёнок)";
 const SLIME=["Слизь","Кал","Супер жидкость"];
 const ADDABLE=["prof","trait","hobby","phobia","fact","health","pack","big"];
@@ -206,6 +216,7 @@ function fmtAge(c){
 function rollOrient(c){
   if(c.a<18)return MINOR_OR;
   if(c.g==="n")return rnd(OV.n);
+  if(Math.random()<.05)return"Асексуал";
   const f=c.g==="f",r=Math.random();
   return r<.6?"Гетеро":r<.73?(f?"Лесбиянка":"Гей"):r<.86?(f?"Бисексуалка":"Бисексуал"):(f?"Фанатка яой":"Фанат Джоджо")}
 const HEALTHY=["Полностью здоров","Железное здоровье","Отличная физическая форма","Полный иммунитет ко всему"];
@@ -670,6 +681,26 @@ function rows(p){
     return '<div class="tr"><span class="k">'+TR[k]+'</span>'+v+'</div>';
   }).join("");
 }
+function badges(p){
+  return p.st==="out"?'<span class="badge bad">исключён</span>':V.phase==="over"?'<span class="badge ok">в бункере</span>':'<span class="badge">'+(p.off?'нет связи':'в игре')+'</span> <span class="badge">спец: '+p.sl+'</span>'}
+function tableHtml(){
+  const pl=V.players.filter(p=>p.st!=="spec"),over=V.phase==="over",me=V.players.find(p=>p.id===V.me),inGame=me&&me.st==="in";
+  let h='<div class="tbl"><table><thead><tr><th class="k"></th>';
+  pl.forEach(p=>{
+    const isMe=p.id===V.me,mine=V.myVote===p.id;
+    h+='<th class="'+(isMe?'me':'')+(p.st==="out"?' out':'')+'"><div><b>'+esc(p.name)+(isMe?' (вы)':'')+'</b></div><div>'+badges(p)+'</div>'+
+      (V.phase==="vote"&&inGame&&p.st==="in"&&!isMe?'<div style="margin-top:6px"><button class="sm'+(mine?' on':'')+'" type="button" data-act="vote" data-id="'+esc(p.id)+'">'+(mine?'Ваш голос':'Голосовать')+'</button></div>':'')+'</th>';
+  });
+  h+='</tr></thead><tbody>';
+  KEYS.forEach(k=>{
+    h+='<tr><th class="k">'+esc(TR[k])+'</th>';
+    pl.forEach(p=>{
+      const full=p.st==="out"||over,shown=p.vals&&p.vals[k]!==undefined&&((p.rv&&p.rv[k]!==undefined)||full);
+      h+='<td class="'+(p.id===V.me?'me':'')+(p.st==="out"?' out':'')+'">'+(shown?esc(p.vals[k]):'<span class="hid">—</span>')+'</td>';
+    });
+    h+='</tr>';
+  });
+  return h+'</tbody></table></div>'}
 function bunkerHtml(b){
   const L={where:"Где находится",built:"Как построен",size:"Размер",broken:"Поломки",inside:"Что внутри",items:"Предметы"};
   if(!b||typeof b!=="object")return "";
@@ -707,15 +738,9 @@ function render(force){
     h+='</div>';
     h+=admHtml();
   }
+  if(me&&me.st!=="spec"&&me.vals)h+='<h2>Ваши характеристики</h2><div class="card me"><div class="hd"><b>'+esc(me.name)+'</b><span>'+badges(me)+'</span></div>'+rows(me)+'</div>';
   h+=pirateHtml()+spHtml();
-  h+='<h2>Игроки</h2>';
-  V.players.filter(p=>p.st!=="spec").forEach(p=>{
-    const isMe=p.id===V.me,mine=V.myVote===p.id;
-    h+='<div class="card'+(isMe?' me':'')+(p.st==="out"?' out':'')+'"><div class="hd"><b>'+esc(p.name)+(isMe?' (вы)':'')+'</b><span>'+
-      (p.st==="out"?'<span class="badge bad">исключён</span>':ph==="over"?'<span class="badge ok">в бункере</span>':'<span class="badge">'+(p.off?'нет связи':'в игре')+'</span> <span class="badge">спец: '+p.sl+'</span>')+
-      (ph==="vote"&&inGame&&p.st==="in"&&!isMe?' <button class="sm'+(mine?' on':'')+'" type="button" data-act="vote" data-id="'+esc(p.id)+'">'+(mine?'Ваш голос':'Голосовать')+'</button>':'')+
-      '</span></div>'+rows(p)+'</div>';
-  });
+  h+='<h2>Общая таблица</h2><div class="mu">Здесь видно только то, что игроки уже раскрыли.</div>'+tableHtml();
   h+='<h2>Ход игры</h2><ul>'+V.log.slice().reverse().map(l=>'<li>'+esc(l)+'</li>').join("")+'</ul>';
   m.innerHTML=h;
 }
